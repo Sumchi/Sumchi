@@ -31,4 +31,4 @@ Both games are in early alpha, and both are built with AI.
 
 ## Say hello
 
-[Discord](https://discord.gg/zXRcxpPqpP) for patch notes, bug reports and online matches · [itch.io](https://sumchi.itch.io) · [Facebook](https://www.facebook.com/RareWorksStudio) · [Google](https://share.google/uJ7nxKIAXmOiUWXSD) · [alan@rare-works.com](mailto:alan@rare-works.com)
+[Discord](https://discord.gg/zXRcxpPqpP) for patch notes, bug reports and online matches · [itch.io](https://sumchi.itch.io) · [Facebook](https://www.facebook.com/amorgantech) · [Google](https://share.google/uJ7nxKIAXmOiUWXSD) · [alan@rare-works.com](mailto:alan@rare-works.com)
