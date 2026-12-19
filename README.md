@@ -1,0 +1,33 @@
+# Hi, I'm Alan
+
+I make free browser games and run [Rare Works](https://rare-works.com), a small web and software studio.
+
+## Play something
+
+Both are free and run in your browser. Click a picture to open the game.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://heromarch.com"><img src="img/heromarch.png" alt="HeroMarch: rows of pixel-art soldiers on a battlefield" width="100%"></a>
+      <h3><a href="https://heromarch.com">HeroMarch</a></h3>
+      Command a historical army on the ground where it fought. Up to 1,500 men a side, against the AI or a friend online.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://moundkeeper.com"><img src="img/moundkeeper.png" alt="MoundKeeper: a backyard seen from above, with ant mounds in the grass" width="100%"></a>
+      <h3><a href="https://moundkeeper.com">MoundKeeper</a></h3>
+      Raise an ant colony from a single queen. Dig the nest, forage the backyard and outlast what hunts you.
+    </td>
+  </tr>
+</table>
+
+Both games are in early alpha, and both are built with AI.
+
+## Also by me
+
+- [Skeulur](https://skeulur.com): staff scheduling and chat for restaurants
+- [Rare Works](https://rare-works.com): websites and marketing for small businesses
+
+## Say hello
+
+[Discord](https://discord.gg/zXRcxpPqpP) for patch notes, bug reports and online matches · [itch.io](https://sumchi.itch.io) · [alan@rare-works.com](mailto:alan@rare-works.com)
