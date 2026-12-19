@@ -30,4 +30,4 @@ Both games are in early alpha, and both are built with AI.
 
 ## Say hello
 
-[Discord](https://discord.gg/zXRcxpPqpP) for patch notes, bug reports and online matches · [itch.io](https://sumchi.itch.io) · [alan@rare-works.com](mailto:alan@rare-works.com)
+[Discord](https://discord.gg/zXRcxpPqpP) for patch notes, bug reports and online matches · [itch.io](https://sumchi.itch.io) · [Facebook](https://www.facebook.com/RareWorksStudio) · [alan@rare-works.com](mailto:alan@rare-works.com)
