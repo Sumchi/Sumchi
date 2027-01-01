@@ -26,7 +26,7 @@ Both games are in early alpha, and both are built with AI.
 ## Also by me
 
 - [game-assets](https://github.com/Rare-Works/game-assets): open source. Lets AI agents find, preview and place free game art and sounds that fit your game (CC0, and credit-only CC-BY with the credits written for you). With a free add-on it also places the art right in your open Unity, Godot, Unreal or Blender scene, no second tool or engine MCP needed, and it keeps a record of every license. [See games made with it](https://ga.rare-works.com)
-- [super-rare-asset-pack](https://github.com/Rare-Works/super-rare-asset-pack): open source. 478 free packs by about 304 makers, with 15,773 3D models, 66 skies, over 36,000 pictures and icons and 9,700 songs and sounds, plus 580 photo textures and 30,000 animated pixel sprites. Each one is checked, cleaned and credited to its maker, and artists can add their own
+- [super-rare-asset-pack](https://github.com/Rare-Works/super-rare-asset-pack): open source. 483 free packs by about 305 makers, with 17,341 3D models, 66 skies, over 36,000 pictures and icons and 9,700 songs and sounds, plus 580 photo textures and 30,000 animated pixel sprites. Each one is checked, cleaned and credited to its maker, and artists can add their own
 - [ga-games-1](https://github.com/Rare-Works/ga-games-1) and [ga-games-2](https://github.com/Rare-Works/ga-games-2): the small games AI agents built with game-assets, nearly all from one prompt, with the agent's own notes on what went wrong. [Play them](https://ga.rare-works.com)
 - [Skeulur](https://skeulur.com): staff scheduling and chat for restaurants
 - [Rare Works](https://rare-works.com): websites and marketing for small businesses
